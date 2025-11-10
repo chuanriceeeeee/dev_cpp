@@ -1,0 +1,8 @@
+﻿  Source.cpp
+D:\dev\data_structure\24_arrow_operator\24_arrow_operator\Source.cpp(63,13): warning C4311: 'type cast': pointer truncation from 'float *' to 'int'
+D:\dev\data_structure\24_arrow_operator\24_arrow_operator\Source.cpp(63,13): warning C4302: 'type cast': truncation from 'float *' to 'int'
+D:\dev\data_structure\24_arrow_operator\24_arrow_operator\Source.cpp(65,16): warning C4311: 'type cast': pointer truncation from 'float *' to 'int'
+D:\dev\data_structure\24_arrow_operator\24_arrow_operator\Source.cpp(65,16): warning C4302: 'type cast': truncation from 'float *' to 'int'
+D:\dev\data_structure\24_arrow_operator\24_arrow_operator\Source.cpp(67,16): warning C4311: 'type cast': pointer truncation from 'float *' to 'int'
+D:\dev\data_structure\24_arrow_operator\24_arrow_operator\Source.cpp(67,16): warning C4302: 'type cast': truncation from 'float *' to 'int'
+  24_arrow_operator.vcxproj -> D:\dev\data_structure\24_arrow_operator\x64\Debug\24_arrow_operator.exe

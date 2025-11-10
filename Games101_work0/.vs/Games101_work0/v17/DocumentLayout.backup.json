@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\dev\\Games101_work0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D4E7CA9-555B-41BE-8A42-15EB0CC5A14A}|Games101_work0\\Games101_work0.vcxproj|D:\\dev\\Games101_work0\\Games101_work0\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5D4E7CA9-555B-41BE-8A42-15EB0CC5A14A}|Games101_work0\\Games101_work0.vcxproj|solutionrelative:Games101_work0\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\dev\\Games101_work0\\Games101_work0\\main.cpp",
+              "RelativeDocumentMoniker": "Games101_work0\\main.cpp",
+              "ToolTip": "D:\\dev\\Games101_work0\\Games101_work0\\main.cpp*",
+              "RelativeToolTip": "Games101_work0\\main.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-09T06:52:57.107Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

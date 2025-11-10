@@ -1,0 +1,3 @@
+﻿  Source.cpp
+D:\dev\visibility\visibility\Source.cpp(7,2): warning C4094: untagged 'struct' declared no symbols
+  visibility.vcxproj -> D:\dev\visibility\x64\Debug\visibility.exe

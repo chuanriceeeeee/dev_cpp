@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\dev\\hello_world\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C74B970-EACD-4D57-8A0D-0F82176B711F}|hello_world\\hello_world.vcxproj|D:\\dev\\hello_world\\hello_world\\hello_again.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1C74B970-EACD-4D57-8A0D-0F82176B711F}|hello_world\\hello_world.vcxproj|solutionrelative:hello_world\\hello_again.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C74B970-EACD-4D57-8A0D-0F82176B711F}|hello_world\\hello_world.vcxproj|D:\\dev\\hello_world\\hello_world\\Static.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1C74B970-EACD-4D57-8A0D-0F82176B711F}|hello_world\\hello_world.vcxproj|solutionrelative:hello_world\\Static.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C74B970-EACD-4D57-8A0D-0F82176B711F}|hello_world\\hello_world.vcxproj|D:\\dev\\hello_world\\hello_world\\math.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1C74B970-EACD-4D57-8A0D-0F82176B711F}|hello_world\\hello_world.vcxproj|solutionrelative:hello_world\\math.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C74B970-EACD-4D57-8A0D-0F82176B711F}|hello_world\\hello_world.vcxproj|D:\\dev\\hello_world\\hello_world\\mathhead.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1C74B970-EACD-4D57-8A0D-0F82176B711F}|hello_world\\hello_world.vcxproj|solutionrelative:hello_world\\mathhead.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Static.cpp",
+              "DocumentMoniker": "D:\\dev\\hello_world\\hello_world\\Static.cpp",
+              "RelativeDocumentMoniker": "hello_world\\Static.cpp",
+              "ToolTip": "D:\\dev\\hello_world\\hello_world\\Static.cpp",
+              "RelativeToolTip": "hello_world\\Static.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-24T08:56:42.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "mathhead.h",
+              "DocumentMoniker": "D:\\dev\\hello_world\\hello_world\\mathhead.h",
+              "RelativeDocumentMoniker": "hello_world\\mathhead.h",
+              "ToolTip": "D:\\dev\\hello_world\\hello_world\\mathhead.h",
+              "RelativeToolTip": "hello_world\\mathhead.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-09T03:40:36.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "math.cpp",
+              "DocumentMoniker": "D:\\dev\\hello_world\\hello_world\\math.cpp",
+              "RelativeDocumentMoniker": "hello_world\\math.cpp",
+              "ToolTip": "D:\\dev\\hello_world\\hello_world\\math.cpp",
+              "RelativeToolTip": "hello_world\\math.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-09T03:34:34.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "hello_again.cpp",
+              "DocumentMoniker": "D:\\dev\\hello_world\\hello_world\\hello_again.cpp",
+              "RelativeDocumentMoniker": "hello_world\\hello_again.cpp",
+              "ToolTip": "D:\\dev\\hello_world\\hello_world\\hello_again.cpp",
+              "RelativeToolTip": "hello_world\\hello_again.cpp",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAAIQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-09T02:42:23.087Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

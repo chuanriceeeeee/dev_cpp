@@ -1,0 +1,2 @@
+﻿  main.cpp
+D:\dev\Games101_work0\Games101_work0\main.cpp(3,9): error C1083: Cannot open include file: 'eigen3/Eigen/Core': No such file or directory

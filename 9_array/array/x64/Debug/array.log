@@ -1,0 +1,3 @@
+﻿  Source.cpp
+D:\dev\array\array\Source.cpp(34,6): warning C4101: 'example': unreferenced local variable
+  array.vcxproj -> D:\dev\array\x64\Debug\array.exe

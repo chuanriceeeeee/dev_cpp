@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\dev\\26_library_use_static_link\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B58EECC4-527A-4F53-A00C-3B3A1FA51E97}|26_library_use_static_link\\26_library_use_static_link.vcxproj|C:\\dev\\26_library_use_static_link\\26_library_use_static_link\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B58EECC4-527A-4F53-A00C-3B3A1FA51E97}|26_library_use_static_link\\26_library_use_static_link.vcxproj|solutionrelative:26_library_use_static_link\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B58EECC4-527A-4F53-A00C-3B3A1FA51E97}|26_library_use_static_link\\26_library_use_static_link.vcxproj|C:\\DEV\\26_LIBRARY_USE_STATIC_LINK\\DEPENDENCIES\\GLFW\\INCLUDE\\GLFW\\GLFW3.H||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B58EECC4-527A-4F53-A00C-3B3A1FA51E97}|26_library_use_static_link\\26_library_use_static_link.vcxproj|solutionrelative:DEPENDENCIES\\GLFW\\INCLUDE\\GLFW\\GLFW3.H||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "glfw3.h",
+              "DocumentMoniker": "C:\\dev\\26_library_use_static_link\\Dependencies\\GLFW\\include\\GLFW\\glfw3.h",
+              "RelativeDocumentMoniker": "Dependencies\\GLFW\\include\\GLFW\\glfw3.h",
+              "ToolTip": "C:\\dev\\26_library_use_static_link\\Dependencies\\GLFW\\include\\GLFW\\glfw3.h",
+              "RelativeToolTip": "Dependencies\\GLFW\\include\\GLFW\\glfw3.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-27T12:18:53.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "C:\\dev\\26_library_use_static_link\\26_library_use_static_link\\Source.cpp",
+              "RelativeDocumentMoniker": "26_library_use_static_link\\Source.cpp",
+              "ToolTip": "C:\\dev\\26_library_use_static_link\\26_library_use_static_link\\Source.cpp",
+              "RelativeToolTip": "26_library_use_static_link\\Source.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-17T12:49:14.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+﻿G:\vs\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(534,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (constructor.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  Source.cpp
+  constructor.vcxproj -> D:\dev\constructor\x64\Debug\constructor_destructor.exe

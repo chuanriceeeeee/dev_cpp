@@ -1,0 +1,33 @@
+﻿  Source.cpp
+G:\vs\VC\Tools\MSVC\14.38.33130\include\xmemory(723,103): warning C4244: 'argument': conversion from '_Ty' to 'float', possible loss of data
+G:\vs\VC\Tools\MSVC\14.38.33130\include\xmemory(723,103): warning C4244:         with
+G:\vs\VC\Tools\MSVC\14.38.33130\include\xmemory(723,103): warning C4244:         [
+G:\vs\VC\Tools\MSVC\14.38.33130\include\xmemory(723,103): warning C4244:             _Ty=int
+G:\vs\VC\Tools\MSVC\14.38.33130\include\xmemory(723,103): warning C4244:         ]
+  (compiling source file 'Source.cpp')
+      G:\vs\VC\Tools\MSVC\14.38.33130\include\xmemory(723,103):
+      the template instantiation context (the oldest one first) is
+          D:\dev\data_structure\25_dynamic_array\25_dynamic_array\Source.cpp(40,9):
+          see reference to function template instantiation 'void std::vector<Vertex,std::allocator<Vertex>>::emplace_back<int,int,int>(int &&,int &&,int &&)' being compiled
+          G:\vs\VC\Tools\MSVC\14.38.33130\include\vector(862,24):
+          see reference to function template instantiation '_Ty &std::vector<_Ty,std::allocator<_Ty>>::_Emplace_one_at_back<int,int,int>(int &&,int &&,int &&)' being compiled
+          with
+          [
+              _Ty=Vertex
+          ]
+          G:\vs\VC\Tools\MSVC\14.38.33130\include\vector(780,20):
+          see reference to function template instantiation '_Ty &std::vector<_Ty,std::allocator<_Ty>>::_Emplace_back_with_unused_capacity<int,int,int>(int &&,int &&,int &&)' being compiled
+          with
+          [
+              _Ty=Vertex
+          ]
+          G:\vs\VC\Tools\MSVC\14.38.33130\include\vector(798,27):
+          see reference to function template instantiation 'void std::_Default_allocator_traits<_Alloc>::construct<_Ty,int,int,int>(_Alloc &,_Objty *const ,int &&,int &&,int &&)' being compiled
+          with
+          [
+              _Alloc=std::allocator<Vertex>,
+              _Ty=Vertex,
+              _Objty=Vertex
+          ]
+  
+  25_dynamic_array.vcxproj -> D:\dev\data_structure\25_dynamic_array\x64\Debug\25_dynamic_array.exe

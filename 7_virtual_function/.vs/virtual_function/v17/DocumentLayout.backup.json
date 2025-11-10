@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\dev\\virtual_function\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{820CE96E-6AA6-44C6-B77D-CFD9DE4945A5}|virtual_function\\virtual_function.vcxproj|D:\\dev\\virtual_function\\virtual_function\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{820CE96E-6AA6-44C6-B77D-CFD9DE4945A5}|virtual_function\\virtual_function.vcxproj|solutionrelative:virtual_function\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "D:\\dev\\virtual_function\\virtual_function\\Source.cpp",
+              "RelativeDocumentMoniker": "virtual_function\\Source.cpp",
+              "ToolTip": "D:\\dev\\virtual_function\\virtual_function\\Source.cpp",
+              "RelativeToolTip": "virtual_function\\Source.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-05T13:15:07.864Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

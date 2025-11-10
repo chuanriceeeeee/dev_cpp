@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\dev\\18_implicit_comvertion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5242D5A3-7561-4F51-8BA2-22A3F8484865}|18.implicit_comvertion\\18.implicit_comvertion.vcxproj|D:\\dev\\18_implicit_comvertion\\18.implicit_comvertion\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5242D5A3-7561-4F51-8BA2-22A3F8484865}|18.implicit_comvertion\\18.implicit_comvertion.vcxproj|solutionrelative:18.implicit_comvertion\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "D:\\dev\\18_implicit_comvertion\\18.implicit_comvertion\\Source.cpp",
+              "RelativeDocumentMoniker": "18.implicit_comvertion\\Source.cpp",
+              "ToolTip": "D:\\dev\\18_implicit_comvertion\\18.implicit_comvertion\\Source.cpp",
+              "RelativeToolTip": "18.implicit_comvertion\\Source.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-11T08:14:11.351Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
